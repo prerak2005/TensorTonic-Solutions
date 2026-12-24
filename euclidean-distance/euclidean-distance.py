@@ -5,13 +5,16 @@ def euclidean_distance(x: list, y: list) -> float:
     Returns the Euclidean distance as a Python float.
     """
     # Write code here
-    sum = 0
-    for i in range(len(x)):
-        # print((x[i]-y[i])**2)
-        sum = sum + (x[i]-y[i])**2
-        s = np.sqrt(sum)
-    
+    a = np.array(x)
+    b = np.array(y)
+    c = np.subtract(a,b)
+    d = np.square(c)
+    e = np.sum(d)
+    s = np.sqrt(e)
+
     return s
+
+    
     
 
     
