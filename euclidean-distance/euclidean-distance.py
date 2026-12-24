@@ -7,8 +7,7 @@ def euclidean_distance(x: list, y: list) -> float:
     # Write code here
     a = np.array(x)
     b = np.array(y)
-    diff = np.subtract(a, b)
-    distance = np.sqrt(np.dot(diff, diff))
+    distance = np.linalg.norm(a - b)
 
     return distance
 
