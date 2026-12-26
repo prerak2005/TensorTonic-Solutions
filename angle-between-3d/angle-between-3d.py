@@ -6,11 +6,12 @@ def angle_between_3d(v: list, w: list) -> float:
     """
     # Write code here
     def norm(a):
-        # b = np.array(a)
-        # sqaured = np.square(b)
-        # summed = np.sum(sqaured)
-        # result = np.sqrt(summed)
-        result = np.sqrt(np.sum(np.square(np.array(a))))
+        b = np.array(a)
+        sqaured = np.square(b)
+        summed = np.sum(sqaured)
+        result = np.sqrt(summed)
+        
+
         return result
     v_norm = norm(v)
     w_norm = norm(w)
