@@ -13,17 +13,17 @@ def angle_between_3d(v: list, w: list) -> float:
         result = np.sqrt(summed)
 
         return result
-
     v_norm = norm(v)
     w_norm = norm(w)
-
     if v_norm==0 or w_norm==0:
         return np.nan
 
-    cross =  np.cross(v,w)
-    dot = np.dot(v,w)
-    cross_norm = norm(cross)
-    result = np.arctan2(cross_norm, dot)
+    result = np.arccos((np.dot(v,w))/(v_norm*w_norm))
+
+    # cross =  np.cross(v,w)
+    # dot = np.dot(v,w)
+    # cross_norm = norm(cross)
+    # result = np.arctan2(cross_norm, dot)
 
     return float(result)
 
