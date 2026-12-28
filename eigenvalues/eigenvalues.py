@@ -1,0 +1,17 @@
+import numpy as np
+
+def calculate_eigenvalues(matrix: list) -> np.ndarray:
+    """
+    Returns a sorted NumPy array of real eigenvalues.
+    """
+    # Write code here
+
+    matrix = np.asarray(matrix, dtype=float)
+
+    result = np.linalg.eigvals(matrix)
+
+    result_sorted = np.sort(result)
+
+    return result_sorted
+
+    
