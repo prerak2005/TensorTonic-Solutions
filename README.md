@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Angle Between 3D Vectors](https://www.tensortonic.com/problems/angle-between-3d?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the angle between two 3D vectors in NumPy with clamped cosine values and safe handling of zero norms. |
+| [Orthogonalize a Muon Momentum Update](https://www.tensortonic.com/problems/cs336-l11-muon-spectral-update?utm_source=github&utm_medium=community&utm_campaign=solutions) | Form matrix momentum, replace its compact singular values with one, and apply the resulting spectral update. |
 | [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
 | [Calculate Eigenvalues of a Matrix](https://www.tensortonic.com/problems/eigenvalues?utm_source=github&utm_medium=community&utm_campaign=solutions) | Calculate the eigenvalues of a square matrix and return them in the format required by the numerical contract. |
 | [Implement Euclidean Distance](https://www.tensortonic.com/problems/euclidean-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Euclidean distance between equal-length NumPy vectors as the square root of summed squared differences. |
